@@ -2,6 +2,10 @@
 
 Test table
 
+## About
+
+This is a test table for generate and save table of users
+
 ## Install the dependencies
 
 ```bash
@@ -38,6 +42,13 @@ npm run format
 quasar build
 ```
 
-### Customize the configuration
+## Stack
 
-See [Configuring quasar.config.js](https://v2.quasar.dev/quasar-cli-vite/quasar-config-js).
+
+- **Framework**: Vue.js 3 + Composition API
+- **Language**: TypeScript
+- **State-manager**: Pinia
+- **Bundler**: Vite
+- **UI**: Quasar
+- **Storage**: localStorage
+
